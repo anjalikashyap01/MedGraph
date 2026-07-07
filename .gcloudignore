@@ -1,0 +1,20 @@
+.gcloudignore
+.git
+.gitignore
+.venv/
+.agents/
+dashboard/node_modules/
+dashboard/dist/
+dashboard/src/
+# Ignore raw data files to speed up Cloud Build uploads
+data/primekg.tab
+data/primekg.tab.zip
+# But do NOT ignore the cache folder since we copy it explicitly
+!data/cache/hetero_graph_64.pt
+!data/cache/mappings.pkl
+# Ignore other temporary files
+__pycache__/
+*.log
+*.png
+*.ipynb
+*.md

@@ -1,0 +1,31 @@
+# Python Virtual Environment
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Node/JavaScript dependencies
+node_modules/
+dashboard/node_modules/
+dashboard/dist/
+static/
+
+# Large Datasets (PrimeKG raw database)
+data/primekg.tab
+data/primekg.tab.zip
+
+# Keep processed graph caches and model checkpoints
+!data/cache/hetero_graph_64.pt
+!data/cache/mappings.pkl
+!models/primekg_gnn.pt
+
+# Log files and agent telemetry
+logs/
+*.log
+.gemini/
+.antigravity-ide/
+
+# OS metadata
+.DS_Store
+Thumbs.db

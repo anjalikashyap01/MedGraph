@@ -1,0 +1,21 @@
+# Core PyTorch and PyTorch Geometric dependencies
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torch-geometric
+
+# Data science and therapeutics commons
+requests
+tqdm
+pandas
+numpy<2.0
+scikit-learn
+networkx
+matplotlib
+pyyaml
+ipykernel
+
+# Web Application Server and Frontend Dashboard
+fastapi
+uvicorn
+streamlit
+pydantic
